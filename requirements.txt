@@ -1,0 +1,7 @@
+PySide6>=6.6.0
+mss>=9.0.1
+Pillow>=10.0.0
+requests>=2.31.0
+pyinstaller>=6.0.0
+# 設定管理用
+toml>=0.10.2
